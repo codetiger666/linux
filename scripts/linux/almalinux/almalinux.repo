@@ -24,23 +24,23 @@ enabled=1
 gpgcheck=0
 skip_if_unavailable=1
 
-[NFV]
-name=AlmaLinux-$releasever - NFV
-baseurl=https://repo.almalinux.org/almalinux/$releasever/NFV/$basearch/os/
-enabled=0
-gpgcheck=0
-skip_if_unavailable=1
-
-[RT]
-name=AlmaLinux-$releasever - RT
-baseurl=https://repo.almalinux.org/almalinux/$releasever/RT/$basearch/os/
-enabled=0
-gpgcheck=0
-skip_if_unavailable=1
-
 [extras]
 name=AlmaLinux-$releasever - Extras
 baseurl=https://repo.almalinux.org/almalinux/$releasever/extras/$basearch/os/
+enabled=1
+gpgcheck=0
+skip_if_unavailable=1
+
+[SAPHANA]
+name=AlmaLinux-$releasever - SAPHANA
+baseurl=https://repo.almalinux.org/almalinux/$releasever/SAPHANA/$basearch/os/
+enabled=1
+gpgcheck=0
+skip_if_unavailable=1
+
+[SAP]
+name=AlmaLinux-$releasever - SAP
+baseurl=https://repo.almalinux.org/almalinux/$releasever/SAP/$basearch/os/
 enabled=1
 gpgcheck=0
 skip_if_unavailable=1
